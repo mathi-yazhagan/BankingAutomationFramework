@@ -1,0 +1,22 @@
+# Maven
+target/
+
+# Eclipse
+.settings/
+.project
+.classpath
+bin/
+
+# Logs
+logs/
+*.log
+
+# Reports
+reports/
+
+# Screenshots
+screenshots/
+
+# Operating System
+.DS_Store
+Thumbs.db
