@@ -13,7 +13,7 @@ Banking Automation Framework is an enterprise-level automation testing framework
 - Maven
 - Apache POI
 - Log4j2
-- Extent Reports
+- Extent Report
 - Git & GitHub
 
 ## Project Structure
