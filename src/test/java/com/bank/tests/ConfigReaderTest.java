@@ -6,7 +6,7 @@ public class ConfigReaderTest {
 		public static void main(String[] arg) {
 			
 			new ConfigReader();
-			System.out.println(ConfigReader.getProperties("browser"));
-			System.out.print(ConfigReader.getProperties("url"));
+			System.out.println(ConfigReader.getProperty("browser"));
+			System.out.print(ConfigReader.getProperty("url"));
 		}
 }
