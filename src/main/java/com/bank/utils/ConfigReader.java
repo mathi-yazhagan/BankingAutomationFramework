@@ -8,7 +8,7 @@ import java.util.Properties;
 public class ConfigReader {
 		private static Properties properties = new Properties();
 		
-		public ConfigReader() {
+		static {
 			
 			try {
 				FileInputStream file = new FileInputStream("src/test/resources/config/config.properties");
