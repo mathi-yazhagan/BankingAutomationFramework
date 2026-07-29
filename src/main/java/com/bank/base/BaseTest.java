@@ -16,9 +16,9 @@ public class BaseTest {
 		driver.get(ConfigReader.getProperty("url"));
 	}
 	
-	@AfterMethod
-	public void tearDown() {
-		DriverFactory.quitDriver();
-	}
-	
+//	@AfterMethod
+//	public void tearDown() {
+//		DriverFactory.quitDriver();
+//	}
+//	
 }

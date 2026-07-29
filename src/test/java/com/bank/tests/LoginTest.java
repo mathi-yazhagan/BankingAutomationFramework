@@ -4,14 +4,17 @@ import com.bank.base.BaseTest;
 import org.testng.Assert;
 import org.testng.annotations.Test;
 import com.bank.pages.LoginPage;
+import com.bank.pages.HomePage;
 
 public class LoginTest extends BaseTest {
 	
 	@Test
-	public void verifyLogin() {
+	public void verifyLogin() throws InterruptedException {
 		LoginPage loginPage = new LoginPage(driver);
-		loginPage.login("mabank", "bank123");
+		HomePage homePage = loginPage.login("mathi","mathi@123");
+		Thread.sleep(10000);
 		
-		Assert.assertTrue(loginPage.isLoginSuccessful(), "Login failed: Accounts Overview page was not displayed");
+		Assert.assertTrue(homePage.isLoginSuccessful(), "Login failed: Accounts Overview page was not displayed");
+		
 	}
 }
