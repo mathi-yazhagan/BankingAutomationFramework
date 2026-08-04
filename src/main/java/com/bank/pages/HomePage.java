@@ -9,7 +9,7 @@ public class HomePage {
 	private By accountsOverviewHeading = By.xpath("//a[text()='Accounts Overview']");
 	private By openNewAccountLink = By.linkText("Open New Account");
 	private By transferFundsLink = By.xpath("//a[text()='Transfer Funds']");
-//	private By billPayPageLink = By.xpath("//a[text()='Bill Pay']");
+	private By billPayPageLink = By.xpath("//a[text()='Bill Pay']");
 	
 	public HomePage(WebDriver driver) {
 		this.driver = driver;
@@ -32,6 +32,8 @@ public class HomePage {
 	}
 	
 //	//This is BillPayPage link method.
-//	public BillPayPage 
-	
+	public BillPayPage clickBillPayPage(){
+		driver.findElement(billPayPageLink).click();
+		return new BillPayPage(driver);
+	}
 }
